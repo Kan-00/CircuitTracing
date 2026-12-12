@@ -1,1 +1,3 @@
 # CircuitTracing
+
+In this repository you will find the notebook files used to perform the four experiments in this project. Gemma-2-2b was used as the local LLM in this project and takes 2 GB to 8 GB of VRAM or unified memory depending on quantization, with 4 GB+ of GPU VRAM recommended for smooth performance and at least ~12.7 GB of system RAM if running on a CPU. If system resources are unavailable consider using a lighter model. The xlsx files contain the experiment results used in the paper and the checkpoints allow for you to pickup from where I left off and add more prompts and languages to test.
